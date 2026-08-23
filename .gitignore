@@ -1,0 +1,22 @@
+# Runtime data & secrets — never commit these
+/data/
+.env
+*.local
+
+# Exercise media (downloaded by the `media` docker-compose service, ~140 MB)
+/media/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+frontend/android/app/build/
+frontend/android/.gradle/
+frontend/ios/App/Pods/
+frontend/ios/App/build/
+frontend/ios/App/DerivedData/
+
+# OS junk
+.DS_Store
+Thumbs.db
